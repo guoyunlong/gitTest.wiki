@@ -6,6 +6,11 @@ Welcome to the gitTest wiki!
 + 1
 - 1
 
+# 一级列表
+## 二级列表1
+## 二级列表2
+### 三级列表
+
 <code>
     public static void main(String args[]){
          System.out.println("git test");
